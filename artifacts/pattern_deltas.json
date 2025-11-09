@@ -1,0 +1,101 @@
+{
+  "question": {
+    "question": 1.0,
+    "cause_effect": 0.1845,
+    "example": 0.0831,
+    "compare": 0.0,
+    "procedure": 0.0785,
+    "definition": 0.1595,
+    "affective": 0.0,
+    "goal": 0.1702,
+    "insights": 0.1953
+  },
+  "cause_effect": {
+    "question": 0.1845,
+    "cause_effect": 1.0,
+    "example": 0.1271,
+    "compare": 0.0,
+    "procedure": 0.0976,
+    "definition": 0.6274,
+    "affective": 0.0,
+    "goal": 0.5928,
+    "insights": 0.4961
+  },
+  "example": {
+    "question": 0.0831,
+    "cause_effect": 0.1271,
+    "example": 1.0,
+    "compare": 0.0,
+    "procedure": 0.7806,
+    "definition": 0.1249,
+    "affective": 0.0,
+    "goal": 0.1174,
+    "insights": 0.1127
+  },
+  "compare": {
+    "question": 0.0,
+    "cause_effect": 0.0,
+    "example": 0.0,
+    "compare": 1.0,
+    "procedure": 0.0,
+    "definition": 0.0,
+    "affective": 0.0,
+    "goal": 0.0,
+    "insights": 0.0
+  },
+  "procedure": {
+    "question": 0.0785,
+    "cause_effect": 0.0976,
+    "example": 0.7806,
+    "compare": 0.0,
+    "procedure": 1.0,
+    "definition": 0.1005,
+    "affective": 0.0,
+    "goal": 0.0953,
+    "insights": 0.0974
+  },
+  "definition": {
+    "question": 0.1595,
+    "cause_effect": 0.6274,
+    "example": 0.1249,
+    "compare": 0.0,
+    "procedure": 0.1005,
+    "definition": 1.0,
+    "affective": 0.0,
+    "goal": 0.8684,
+    "insights": 0.5686
+  },
+  "affective": {
+    "question": 0.0,
+    "cause_effect": 0.0,
+    "example": 0.0,
+    "compare": 0.0,
+    "procedure": 0.0,
+    "definition": 0.0,
+    "affective": 1.0,
+    "goal": 0.0,
+    "insights": 0.0
+  },
+  "goal": {
+    "question": 0.1702,
+    "cause_effect": 0.5928,
+    "example": 0.1174,
+    "compare": 0.0,
+    "procedure": 0.0953,
+    "definition": 0.8684,
+    "affective": 0.0,
+    "goal": 1.0,
+    "insights": 0.622
+  },
+  "insights": {
+    "question": 0.1953,
+    "cause_effect": 0.4961,
+    "example": 0.1127,
+    "compare": 0.0,
+    "procedure": 0.0974,
+    "definition": 0.5686,
+    "affective": 0.0,
+    "goal": 0.622,
+    "insights": 1.0
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "question": {
+    "cause_effect": 0.8127,
+    "example": 0.5792,
+    "compare": 0.0,
+    "procedure": 0.6494,
+    "definition": 0.6197,
+    "affective": 0.0,
+    "goal": 0.661,
+    "insights": 0.7482
+  },
+  "cause_effect": {
+    "question": 0.8127,
+    "example": 0.8331,
+    "compare": 0.0,
+    "procedure": 0.6634,
+    "definition": 0.8602,
+    "affective": 0.0,
+    "goal": 0.8398,
+    "insights": 0.7482
+  },
+  "example": {
+    "question": 0.5792,
+    "cause_effect": 0.8331,
+    "compare": 0.0,
+    "procedure": 0.7605,
+    "definition": 0.806,
+    "affective": 0.0,
+    "goal": 0.7955,
+    "insights": 0.7482
+  },
+  "compare": {
+    "question": 0.0,
+    "cause_effect": 0.0,
+    "example": 0.0,
+    "procedure": 0.0,
+    "definition": 0.0,
+    "affective": 0.0,
+    "goal": 0.0,
+    "insights": 0.0
+  },
+  "procedure": {
+    "question": 0.6494,
+    "cause_effect": 0.6634,
+    "example": 0.7605,
+    "compare": 0.0,
+    "definition": 0.6313,
+    "affective": 0.0,
+    "goal": 0.6194,
+    "insights": 0.5781
+  },
+  "definition": {
+    "question": 0.6197,
+    "cause_effect": 0.8602,
+    "example": 0.806,
+    "compare": 0.0,
+    "procedure": 0.6313,
+    "affective": 0.0,
+    "goal": 0.8649,
+    "insights": 0.7482
+  },
+  "affective": {
+    "question": 0.0,
+    "cause_effect": 0.0,
+    "example": 0.0,
+    "compare": 0.0,
+    "procedure": 0.0,
+    "definition": 0.0,
+    "goal": 0.0,
+    "insights": 0.0
+  },
+  "goal": {
+    "question": 0.661,
+    "cause_effect": 0.8398,
+    "example": 0.7955,
+    "compare": 0.0,
+    "procedure": 0.6194,
+    "definition": 0.8649,
+    "affective": 0.0,
+    "insights": 0.7482
+  },
+  "insights": {
+    "question": 0.7482,
+    "cause_effect": 0.7482,
+    "example": 0.7482,
+    "compare": 0.0,
+    "procedure": 0.5781,
+    "definition": 0.7482,
+    "affective": 0.0,
+    "goal": 0.7482
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "question": {
+    "count": 0,
+    "frags": [],
+    "steps": [],
+    "step_frags": []
+  },
+  "cause_effect": {
+    "count": 0,
+    "frags": [],
+    "steps": [],
+    "step_frags": []
+  },
+  "example": {
+    "count": 63,
+    "frags": [
+      "Few-shot learning enables models to learn new tasks from very few examples by leveraging prior knowledge",
+      "meta-learning, prompt engineering, and fine-tuning pre-trained models",
+      "Supervised learning uses fully labeled data; semi-supervised learning leverages both labeled and unlabeled examples",
+      "uncertainty sampling, query-by-committee, and expected model change",
+      "Adversarial robustness measures model resilience to intentionally crafted inputs designed to cause misclassification",
+      "In-context learning adapts models through examples in the prompt without parameter updates; fine-tuning modifies model weights on task data",
+      "metric learning, optimization-based meta-learning, and prompt engineering",
+      "difficulty scoring, self-paced learning, and teacher-student frameworks",
+      "model-agnostic meta-learning, optimization-based methods, and metric learning",
+      "Generalization measures performance on unseen data beyond training examples",
+      "diverse training data, appropriate model capacity, and regularization",
+      "image synthesis, text generation, and data augmentation",
+      "Interpretability reveals how models make decisions through explanations",
+      "attention visualization, feature importance, and counterfactual examples",
+      "Few-shot learning adapts to new tasks from minimal examples by leveraging prior knowledge",
+      "In-context learning adapts through examples in prompts without updates; fine-tuning modifies weights on task data",
+      "synthesis, generation, and augmentation",
+      "metric learning, optimization-based meta-learning, and prompt engineering for rapid deployment",
+      "difficulty scoring, self-paced learning, and teacher-student frameworks accelerating learning",
+      "diverse training data, appropriate model capacity, and regularization learning transferable patterns",
+      "attention visualization, feature importance, and counterfactual examples building trust and enabling debugging"
+    ],
+    "steps": [],
+    "step_frags": []
+  },
+  "compare": {
+    "count": 40,
+    "frags": [
+      "Supervised learning uses labeled data to train models, while unsupervised learning finds patterns in unlabeled data",
+      "Batch normalization normalizes across the batch dimension, while layer normalization normalizes across features",
+      "Embeddings map discrete objects like words or images into continuous vector spaces where similar items are close together",
+      "RNNs process sequences sequentially but struggle with long-term dependencies",
+      "Early stopping halts training when validation performance stops improving, preventing overfitting",
+      "Online learning updates models incrementally as new data arrives, while batch learning processes entire datasets at once",
+      "Supervised learning uses fully labeled data; semi-supervised learning leverages both labeled and unlabeled examples",
+      "Centralized learning processes all data in one location; federated learning trains across distributed devices without sharing raw data",
+      "In-context learning adapts models through examples in the prompt without parameter updates; fine-tuning modifies model weights on task data",
+      "Deterministic models produce identical outputs for same inputs; stochastic models include randomness",
+      "Batch learning processes entire datasets at once; online learning updates incrementally with new data",
+      "Supervised learning uses labels to guide representation learning; unsupervised methods discover structure from data alone",
+      "Centralized training processes all data in one location; distributed training splits computation across multiple devices",
+      "Generative models learn joint distributions and can generate samples; discriminative models learn conditional probabilities for classification",
+      "In-context learning adapts through examples in prompts without updates; fine-tuning modifies weights on task data",
+      "Supervised learning uses labels to guide learning; unsupervised methods discover structure from data alone",
+      "Centralized training processes all data in one location; distributed training splits computation across multiple devices reducing time for large models but requiring careful synchronization"
+    ],
+    "steps": [],
+    "step_frags": []
+  },
+  "procedure": {
+    "count": 0,
+    "frags": [],
+    "steps": [],
+    "step_frags": []
+  },
+  "definition": {
+    "count": 0,
+    "frags": [],
+    "steps": [],
+    "step_frags": []
+  },
+  "affective": {
+    "count": 0,
+    "frags": [],
+    "steps": [],
+    "step_frags": []
+  },
+  "goal": {
+    "count": 2,
+    "frags": [
+      "Generalization measures performance on unseen data beyond training examples",
+      "diverse training data, appropriate model capacity, and regularization"
+    ],
+    "steps": [],
+    "step_frags": []
+  },
+  "insights": {
+    "count": 0,
+    "frags": [],
+    "steps": [],
+    "step_frags": []
+  }
+}
